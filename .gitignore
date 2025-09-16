@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+results/
+outputs/
+*.fa
+*.fasta
+*.fna
+*.fq
+*.fastq
+*.tsv
+*.csv
+*.gz
+*.zip
